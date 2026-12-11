@@ -293,4 +293,3 @@ elif menu == "👥 Segmentasi & Rekomendasi":
             st.dataframe(df_cluster[show_cols].head(50), use_container_width=True)
     else:
         st.info("Data cluster tidak ditemukan.")
-print )nnauydgduaqhwyuquegyu
