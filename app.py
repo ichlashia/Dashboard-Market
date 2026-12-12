@@ -30,11 +30,11 @@ st.set_page_config(
 # ============================================================
 # 2. DESIGN TOKENS, IMAGES & CSS
 # ============================================================
-GREEN = "#0E6B4F"
-GREEN_DARK = "#0A4A37"
-GREEN_SOFT = "#E7F4EE"
-ORANGE = "#F2994A"
-ORANGE_SOFT = "#FFF2E6"
+GREEN = "#B3202A"
+GREEN_DARK = "#6E1419"
+GREEN_SOFT = "#FCEBEA"
+ORANGE = "#F2B53A"
+ORANGE_SOFT = "#FFF6E0"
 INK = "#1B2430"
 MUTED = "#6B7380"
 
@@ -46,9 +46,9 @@ IMG_PRODUCE = "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto
 IMG_BASKET = "https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=900&q=70"
 
 SEGMENT_STYLE = {
-    0: {"color": "#E8833A", "soft": "#FFF1E5", "icon": "💤", "tag": "Perlu Reaktivasi"},
-    1: {"color": "#2F80ED", "soft": "#EAF2FE", "icon": "🛒", "tag": "Potensi Tumbuh"},
-    2: {"color": "#0E6B4F", "soft": "#E7F4EE", "icon": "👑", "tag": "Pelanggan Utama"},
+    0: {"color": "#E0A526", "soft": "#FFF6E0", "icon": "💤", "tag": "Perlu Reaktivasi"},
+    1: {"color": "#E0605A", "soft": "#FDEEEC", "icon": "🛒", "tag": "Potensi Tumbuh"},
+    2: {"color": "#8E1B22", "soft": "#F8E4E5", "icon": "👑", "tag": "Pelanggan Utama"},
 }
 FALLBACK_COLORS = ["#8E44AD", "#16A085", "#C0392B", "#2C3E50"]
 
@@ -70,10 +70,10 @@ CART_SVG = """
 <svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
 <defs>
 <linearGradient id="bagG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D9B5"/><stop offset="1" stop-color="#E9B97F"/></linearGradient>
-<linearGradient id="cartG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDEFE7"/></linearGradient>
+<linearGradient id="cartG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FBE3E4"/></linearGradient>
 </defs>
 <ellipse cx="215" cy="292" rx="165" ry="14" fill="rgba(0,0,0,.18)"/>
-<circle cx="170" cy="118" r="30" fill="#F2994A"/><path d="M170 88 q6 -14 18 -14" stroke="#2E7D32" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="170" cy="118" r="30" fill="#F2B53A"/><path d="M170 88 q6 -14 18 -14" stroke="#2E7D32" stroke-width="5" fill="none" stroke-linecap="round"/>
 <circle cx="228" cy="108" r="27" fill="#E5484D"/><path d="M228 82 q-2 -12 8 -18" stroke="#5D4037" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="240" cy="72" rx="10" ry="5" fill="#43A047" transform="rotate(-25 240 72)"/>
 <rect x="258" y="58" width="26" height="78" rx="9" fill="#4FC3F7"/><rect x="264" y="44" width="14" height="18" rx="3" fill="#0288D1"/><rect x="258" y="84" width="26" height="20" fill="#FFFFFF" opacity=".85"/>
 <path d="M120 112 q20 -34 58 -20 l-8 40 z" fill="#FFD54F"/>
@@ -81,38 +81,38 @@ CART_SVG = """
 <ellipse cx="200" cy="140" rx="38" ry="16" fill="#C8A165"/><path d="M174 134 l6 10 M194 130 l6 12 M214 130 l6 12" stroke="#A47C45" stroke-width="3"/>
 <path d="M70 70 h38 l40 150 h180 l34 -112" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M112 120 h250 l-30 100 h-185 z" fill="url(#cartG)" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
-<path d="M140 145 h210 M150 172 h190 M160 198 h170" stroke="#9CCFB9" stroke-width="4"/>
-<path d="M175 120 l10 100 M215 120 l5 100 M255 120 l0 100 M295 120 l-6 100 M335 120 l-14 100" stroke="#9CCFB9" stroke-width="4"/>
+<path d="M140 145 h210 M150 172 h190 M160 198 h170" stroke="#F3B9BC" stroke-width="4"/>
+<path d="M175 120 l10 100 M215 120 l5 100 M255 120 l0 100 M295 120 l-6 100 M335 120 l-14 100" stroke="#F3B9BC" stroke-width="4"/>
 <circle cx="170" cy="262" r="18" fill="#1B2430"/><circle cx="170" cy="262" r="7" fill="#FFFFFF"/>
 <circle cx="310" cy="262" r="18" fill="#1B2430"/><circle cx="310" cy="262" r="7" fill="#FFFFFF"/>
 <path d="M148 220 l10 26 h150" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
 <path d="M360 40 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 z" fill="#FFE08A"/>
 <path d="M60 170 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z" fill="#FFE08A"/>
-<g transform="rotate(12 360 190)"><path d="M340 168 h44 l14 22 l-14 22 h-44 z" fill="#F2994A"/><circle cx="352" cy="190" r="4" fill="#FFFFFF"/><text x="362" y="196" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">%</text></g>
+<g transform="rotate(12 360 190)"><path d="M340 168 h44 l14 22 l-14 22 h-44 z" fill="#F2B53A"/><circle cx="352" cy="190" r="4" fill="#FFFFFF"/><text x="362" y="196" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">%</text></g>
 </svg>
 """
 
 LOGO_SVG = """
 <svg viewBox="0 0 40 40" width="38" height="38" xmlns="http://www.w3.org/2000/svg">
-<rect width="40" height="40" rx="12" fill="#0E6B4F"/>
+<rect width="40" height="40" rx="12" fill="#B3202A"/>
 <path d="M9 12 h4 l4 14 h12 l3 -10 h-17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="18" cy="30" r="2.2" fill="#F2994A"/><circle cx="28" cy="30" r="2.2" fill="#F2994A"/>
+<circle cx="18" cy="30" r="2.2" fill="#F2B53A"/><circle cx="28" cy="30" r="2.2" fill="#F2B53A"/>
 </svg>
 """
 
 html(
     """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 :root {
---green: #0E6B4F; --green-dark: #0A4A37; --green-soft: #E7F4EE;
---orange: #F2994A; --orange-soft: #FFF2E6;
---ink: #1B2430; --muted: #6B7380; --line: #E8ECEA; --canvas: #F6F8F5;
+--green: #B3202A; --green-dark: #6E1419; --green-soft: #FCEBEA;
+--orange: #F2B53A; --orange-soft: #FFF6E0;
+--ink: #1B2430; --muted: #6B7380; --line: #EFE6E3; --canvas: #FBF7F4;
 }
 
 html, body, [class*="css"], [data-testid="stAppViewContainer"], .stMarkdown, button, input, textarea {
-font-family: 'Plus Jakarta Sans', sans-serif !important;
+font-family: 'Poppins', sans-serif !important;
 }
 .stApp { background: var(--canvas); color: var(--ink); }
 
@@ -123,28 +123,28 @@ font-family: 'Plus Jakarta Sans', sans-serif !important;
 .block-container { padding-top: 1.1rem !important; padding-bottom: 3rem; max-width: 1280px; }
 footer { visibility: hidden; }
 
-h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif !important; color: var(--ink); letter-spacing: -0.4px; }
+h1, h2, h3, h4 { font-family: 'Poppins', sans-serif !important; color: var(--ink); letter-spacing: -0.4px; }
 
 /* --- NAVBAR --- */
 .navbar { display:flex; align-items:center; justify-content:space-between; background:#FFFFFF; border:1px solid var(--line);
-border-radius:18px; padding:12px 20px; box-shadow:0 6px 24px rgba(16,40,30,.06); margin-bottom:10px; }
+border-radius:18px; padding:12px 20px; box-shadow:0 6px 24px rgba(60,20,20,.06); margin-bottom:10px; }
 .brand { display:flex; align-items:center; gap:12px; }
 .brand-name { font-weight:800; font-size:1.15rem; color:var(--ink); line-height:1.1; }
 .brand-name span { color: var(--green); }
 .brand-sub { font-size:.74rem; color:var(--muted); font-weight:500; }
 .nav-badges { display:flex; gap:8px; flex-wrap:wrap; }
 .badge { font-size:.72rem; font-weight:700; padding:6px 11px; border-radius:999px; background:var(--green-soft); color:var(--green); }
-.badge.orange { background:var(--orange-soft); color:#C46A1C; }
+.badge.orange { background:var(--orange-soft); color:#A86F00; }
 
 /* tombol navigasi (segmented control, key="nav") */
 .st-key-nav, .st-key-nav [data-testid="stButtonGroup"] { width:100% !important; }
 .st-key-nav [role="radiogroup"] { width:100%; display:flex; flex-wrap:nowrap; gap:6px; background:#FFFFFF; border:1px solid var(--line);
-border-radius:16px; padding:6px; box-shadow:0 4px 16px rgba(16,40,30,.04); }
+border-radius:16px; padding:6px; box-shadow:0 4px 16px rgba(60,20,20,.04); }
 .st-key-nav button { flex:1 1 0; max-width:none !important; border:0 !important; border-radius:12px !important; background:transparent !important;
 color:var(--muted) !important; min-height:2.8rem; transition:all .15s ease; }
 .st-key-nav button p { font-weight:700 !important; font-size:.92rem; }
 .st-key-nav button:hover { background:var(--green-soft) !important; color:var(--green) !important; }
-.st-key-nav button[aria-checked="true"] { background:linear-gradient(135deg, #0E6B4F, #12855F) !important; box-shadow:0 6px 16px rgba(14,107,79,.25); }
+.st-key-nav button[aria-checked="true"] { background:linear-gradient(135deg, #B3202A, #D2353D) !important; box-shadow:0 6px 16px rgba(179,32,42,.25); }
 .st-key-nav button[aria-checked="true"] p { color:#FFFFFF !important; }
 /* pills pemilih segmen */
 .st-key-seg_pick button[aria-checked="true"] { background:var(--green) !important; border-color:var(--green) !important; }
@@ -153,12 +153,12 @@ color:var(--muted) !important; min-height:2.8rem; transition:all .15s ease; }
 /* --- HERO --- */
 .hero { position:relative; overflow:hidden; border-radius:26px; padding:44px 46px; margin:18px 0 26px 0; color:#FFFFFF;
 display:grid; grid-template-columns: 1.25fr .9fr; gap:20px; align-items:center;
-box-shadow:0 18px 40px rgba(10,74,55,.22); }
-.hero.home { background-image: linear-gradient(110deg, rgba(8,60,44,.96) 0%, rgba(14,107,79,.90) 48%, rgba(14,107,79,.55) 100%), var(--hero-img), linear-gradient(120deg,#0A4A37,#12855F); background-size:cover; background-position:center; }
+box-shadow:0 18px 40px rgba(110,20,25,.22); }
+.hero.home { background-image: linear-gradient(110deg, rgba(90,15,20,.96) 0%, rgba(179,32,42,.90) 48%, rgba(179,32,42,.55) 100%), var(--hero-img), linear-gradient(120deg,#6E1419,#D2353D); background-size:cover; background-position:center; }
 .hero .eyebrow { display:inline-block; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25); padding:6px 12px;
 border-radius:999px; font-size:.72rem; font-weight:800; letter-spacing:1.4px; text-transform:uppercase; margin-bottom:16px; }
 .hero h1 { color:#FFFFFF !important; font-size:2.6rem; line-height:1.12; margin:0 0 14px 0; font-weight:800; }
-.hero h1 em { font-style:normal; color:#FFD08A; }
+.hero h1 em { font-style:normal; color:#FFD45C; }
 .hero p { color:rgba(255,255,255,.88); font-size:1.02rem; line-height:1.65; margin:0 0 22px 0; max-width:560px; }
 .hero-chips { display:flex; gap:10px; flex-wrap:wrap; }
 .hero-chip { background:#FFFFFF; color:var(--green-dark); font-weight:700; font-size:.82rem; padding:9px 14px; border-radius:12px; }
@@ -166,17 +166,17 @@ border-radius:999px; font-size:.72rem; font-weight:800; letter-spacing:1.4px; te
 .hero-svg { width:100%; max-width:420px; display:block; margin-left:auto; filter: drop-shadow(0 10px 20px rgba(0,0,0,.18)); }
 
 .page-hero { border-radius:22px; padding:30px 34px; margin:18px 0 22px 0; color:#FFFFFF; position:relative; overflow:hidden;
-background-size:cover; background-position:center; box-shadow:0 12px 30px rgba(10,74,55,.16); }
+background-size:cover; background-position:center; box-shadow:0 12px 30px rgba(110,20,25,.16); }
 .page-hero h1 { color:#FFFFFF !important; font-size:2rem; margin:6px 0 8px 0; font-weight:800; }
 .page-hero p { color:rgba(255,255,255,.9); margin:0; max-width:720px; line-height:1.6; }
-.page-hero .eyebrow { font-size:.72rem; font-weight:800; letter-spacing:1.6px; text-transform:uppercase; color:#FFD08A; }
+.page-hero .eyebrow { font-size:.72rem; font-weight:800; letter-spacing:1.6px; text-transform:uppercase; color:#FFD45C; }
 .page-hero .deco { position:absolute; right:28px; top:50%; transform:translateY(-50%); font-size:4.6rem; opacity:.9; }
 
 /* --- KPI cards --- */
 .kpi-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; margin-bottom:8px; }
 .kpi { background:#FFFFFF; border:1px solid var(--line); border-radius:20px; padding:20px; display:flex; gap:14px; align-items:center;
-box-shadow:0 6px 20px rgba(16,40,30,.04); transition: transform .15s ease, box-shadow .15s ease; }
-.kpi:hover { transform: translateY(-3px); box-shadow:0 12px 28px rgba(16,40,30,.08); }
+box-shadow:0 6px 20px rgba(60,20,20,.04); transition: transform .15s ease, box-shadow .15s ease; }
+.kpi:hover { transform: translateY(-3px); box-shadow:0 12px 28px rgba(60,20,20,.08); }
 .kpi-icon { width:52px; height:52px; border-radius:16px; display:flex; align-items:center; justify-content:center; font-size:1.55rem; flex-shrink:0; }
 .kpi-label { color:var(--muted); font-size:.8rem; font-weight:600; }
 .kpi-value { color:var(--ink); font-size:1.55rem; font-weight:800; line-height:1.2; }
@@ -184,26 +184,26 @@ box-shadow:0 6px 20px rgba(16,40,30,.04); transition: transform .15s ease, box-s
 
 /* --- section titles --- */
 .kicker { color:var(--green); text-transform:uppercase; font-size:.72rem; font-weight:800; letter-spacing:1.5px; margin:26px 0 2px 0; }
-.section-title { font-size:1.45rem; font-weight:800; color:var(--ink); margin:0 0 4px 0; }
+.section-title { font-size:1.45rem; font-weight:800; color:#6E1419; margin:0 0 4px 0; }
 .section-desc { color:var(--muted); font-size:.92rem; margin:0 0 14px 0; }
 
 /* --- generic cards --- */
-.card { background:#FFFFFF; border:1px solid var(--line); border-radius:20px; padding:20px 22px; box-shadow:0 6px 20px rgba(16,40,30,.04); height:100%; }
+.card { background:#FFFFFF; border:1px solid var(--line); border-radius:20px; padding:20px 22px; box-shadow:0 6px 20px rgba(60,20,20,.04); height:100%; }
 [data-testid="stVerticalBlockBorderWrapper"]:has(> div > [data-testid="stVerticalBlock"]) { border-radius:20px !important; }
-div[data-testid="stVerticalBlockBorderWrapper"] { background:#FFFFFF; border-color: var(--line) !important; border-radius:20px !important; box-shadow:0 6px 20px rgba(16,40,30,.04); }
+div[data-testid="stVerticalBlockBorderWrapper"] { background:#FFFFFF; border-color: var(--line) !important; border-radius:20px !important; box-shadow:0 6px 20px rgba(60,20,20,.04); }
 [data-testid="stLayoutWrapper"] > div[data-testid="stVerticalBlock"] { border-radius:20px; }
 
 /* steps */
 .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
 .step { background:#FFFFFF; border:1px solid var(--line); border-radius:20px; padding:22px; position:relative; }
-.step-num { position:absolute; top:16px; right:18px; font-size:2.4rem; font-weight:800; color:#EEF2EF; }
+.step-num { position:absolute; top:16px; right:18px; font-size:2.4rem; font-weight:800; color:#F3ECEA; }
 .step-icon { width:48px; height:48px; border-radius:14px; background:var(--green-soft); display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin-bottom:12px; }
 .step h4 { margin:0 0 6px 0; font-size:1.02rem; }
 .step p { margin:0; color:var(--muted); font-size:.86rem; line-height:1.55; }
 
 /* segment cards */
 .seg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-.seg-card { background:#FFFFFF; border:1px solid var(--line); border-radius:22px; overflow:hidden; box-shadow:0 6px 20px rgba(16,40,30,.04); }
+.seg-card { background:#FFFFFF; border:1px solid var(--line); border-radius:22px; overflow:hidden; box-shadow:0 6px 20px rgba(60,20,20,.04); }
 .seg-top { padding:18px 20px 14px 20px; display:flex; align-items:center; gap:12px; }
 .seg-emoji { width:50px; height:50px; border-radius:15px; display:flex; align-items:center; justify-content:center; font-size:1.5rem; }
 .seg-name { font-weight:800; font-size:1rem; line-height:1.25; color:var(--ink); }
@@ -214,32 +214,32 @@ div[data-testid="stVerticalBlockBorderWrapper"] { background:#FFFFFF; border-col
 .seg-stats b { display:block; font-size:1rem; color:var(--ink); }
 .seg-stats span { font-size:.7rem; color:var(--muted); font-weight:600; }
 .seg-foot { padding:12px 20px 16px 20px; font-size:.82rem; color:var(--muted); line-height:1.5; }
-.seg-bar { height:6px; border-radius:6px; background:#EEF2EF; margin:0 20px 4px 20px; overflow:hidden; }
+.seg-bar { height:6px; border-radius:6px; background:#F3ECEA; margin:0 20px 4px 20px; overflow:hidden; }
 .seg-bar > i { display:block; height:100%; border-radius:6px; }
 
 /* photo tiles */
 .photo-grid { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:16px; }
 .photo { border-radius:22px; min-height:210px; background-size:cover; background-position:center; position:relative; overflow:hidden;
-display:flex; align-items:flex-end; padding:18px; color:#FFFFFF; box-shadow:0 10px 26px rgba(16,40,30,.12); }
+display:flex; align-items:flex-end; padding:18px; color:#FFFFFF; box-shadow:0 10px 26px rgba(60,20,20,.12); }
 .photo b { font-size:1.05rem; display:block; }
 .photo span { font-size:.8rem; opacity:.9; }
 
 /* recommendation */
-.basket { display:flex; align-items:center; gap:14px; flex-wrap:wrap; background:#FFFFFF; border:1px dashed #BFD8CC; border-radius:18px; padding:16px 18px; }
+.basket { display:flex; align-items:center; gap:14px; flex-wrap:wrap; background:#FFFFFF; border:1px dashed #EBC2C4; border-radius:18px; padding:16px 18px; }
 .chip { display:inline-flex; align-items:center; gap:8px; background:var(--green-soft); color:var(--green-dark); font-weight:700; font-size:.85rem; padding:9px 14px; border-radius:12px; }
 .arrow { font-size:1.4rem; color:var(--orange); font-weight:800; }
 .rec-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:16px; margin-top:14px; }
-.rec { background:#FFFFFF; border:1px solid var(--line); border-radius:20px; padding:18px; position:relative; box-shadow:0 6px 20px rgba(16,40,30,.05); transition: transform .15s ease; }
-.rec:hover { transform: translateY(-3px); box-shadow:0 14px 30px rgba(16,40,30,.09); }
-.rec-rank { position:absolute; top:14px; right:14px; background:var(--orange-soft); color:#C46A1C; font-weight:800; font-size:.72rem; padding:4px 9px; border-radius:999px; }
-.rec-thumb { width:56px; height:56px; border-radius:16px; display:flex; align-items:center; justify-content:center; font-size:1.7rem; background:linear-gradient(135deg,#FFF2E6,#FFE2C4); margin-bottom:12px; }
+.rec { background:#FFFFFF; border:1px solid var(--line); border-radius:20px; padding:18px; position:relative; box-shadow:0 6px 20px rgba(60,20,20,.05); transition: transform .15s ease; }
+.rec:hover { transform: translateY(-3px); box-shadow:0 14px 30px rgba(60,20,20,.09); }
+.rec-rank { position:absolute; top:14px; right:14px; background:var(--orange-soft); color:#A86F00; font-weight:800; font-size:.72rem; padding:4px 9px; border-radius:999px; }
+.rec-thumb { width:56px; height:56px; border-radius:16px; display:flex; align-items:center; justify-content:center; font-size:1.7rem; background:linear-gradient(135deg,#FFF6E0,#FFE9B8); margin-bottom:12px; }
 .rec-name { font-weight:800; font-size:.95rem; color:var(--ink); line-height:1.35; margin-bottom:12px; min-height:2.6em; }
 .meter { margin-bottom:8px; }
 .meter-top { display:flex; justify-content:space-between; font-size:.74rem; color:var(--muted); font-weight:600; margin-bottom:4px; }
 .meter-top b { color:var(--ink); }
-.meter-bar { height:7px; background:#EEF2EF; border-radius:7px; overflow:hidden; }
-.meter-bar i { display:block; height:100%; border-radius:7px; background:linear-gradient(90deg,#12855F,#0E6B4F); }
-.meter-bar i.lift { background:linear-gradient(90deg,#F7B267,#F2994A); }
+.meter-bar { height:7px; background:#F3ECEA; border-radius:7px; overflow:hidden; }
+.meter-bar i { display:block; height:100%; border-radius:7px; background:linear-gradient(90deg,#D2353D,#B3202A); }
+.meter-bar i.lift { background:linear-gradient(90deg,#F7CF6B,#F2B53A); }
 .source-pill { display:inline-block; font-size:.78rem; font-weight:700; padding:7px 12px; border-radius:999px; }
 .profile { display:flex; gap:18px; align-items:center; border-radius:20px; padding:20px 22px; border:1px solid var(--line); }
 .profile .big { font-size:2.3rem; width:66px; height:66px; border-radius:20px; display:flex; align-items:center; justify-content:center; background:#FFFFFF; }
@@ -254,13 +254,13 @@ display:flex; align-items:flex-end; padding:18px; color:#FFFFFF; box-shadow:0 10
 /* widgets */
 .stButton > button, .stFormSubmitButton > button, .stDownloadButton > button {
 border-radius:12px; font-weight:700; min-height:2.8rem; transition:all .15s ease; }
-.stButton > button[kind="primary"] { background:linear-gradient(135deg,#F2994A,#E57F2A); border:0; color:#FFFFFF; box-shadow:0 8px 18px rgba(242,153,74,.3); }
-.stButton > button[kind="primary"]:hover { transform:translateY(-1px); box-shadow:0 12px 24px rgba(242,153,74,.38); color:#FFFFFF; }
+.stButton > button[kind="primary"] { background:linear-gradient(135deg,#D2353D,#8E1B22); border:0; color:#FFFFFF; box-shadow:0 8px 18px rgba(179,32,42,.3); }
+.stButton > button[kind="primary"]:hover { transform:translateY(-1px); box-shadow:0 12px 24px rgba(179,32,42,.38); color:#FFFFFF; }
 [data-testid="stTextInput"] input, [data-testid="stNumberInput"] input { border-radius:10px; }
 [data-testid="stDataFrame"] { border-radius:14px; overflow:hidden; }
 div[data-testid="stAlert"] { border-radius:14px; }
 
-.footer { margin-top:40px; border-radius:22px; background:#0A4A37; color:rgba(255,255,255,.8); padding:26px 30px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-size:.82rem; }
+.footer { margin-top:40px; border-radius:22px; background:#6E1419; color:rgba(255,255,255,.8); padding:26px 30px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-size:.82rem; }
 .footer b { color:#FFFFFF; font-size:1rem; }
 
 @media (max-width: 900px) {
@@ -596,10 +596,10 @@ def section(kicker: str, title: str, desc: str = ""):
     html(f'<div class="kicker">{kicker}</div><div class="section-title">{title}</div>{desc_html}')
 
 
-def page_hero(eyebrow: str, title: str, desc: str, deco: str, image: str, tint: str = "rgba(10,74,55,.92)"):
+def page_hero(eyebrow: str, title: str, desc: str, deco: str, image: str, tint: str = "rgba(110,20,25,.92)"):
     html(
         f"""
-<div class="page-hero" style="background-image: linear-gradient(100deg, {tint} 0%, {tint} 55%, rgba(10,74,55,.45) 100%), url('{image}'), linear-gradient(120deg,#0A4A37,#12855F);">
+<div class="page-hero" style="background-image: linear-gradient(100deg, {tint} 0%, {tint} 55%, rgba(110,20,25,.45) 100%), url('{image}'), linear-gradient(120deg,#6E1419,#D2353D);">
 <div class="eyebrow">{eyebrow}</div>
 <h1>{title}</h1>
 <p>{desc}</p>
@@ -615,12 +615,12 @@ def style_fig(fig, height=360):
         margin=dict(l=10, r=10, t=10, b=10),
         plot_bgcolor="rgba(0,0,0,0)",
         paper_bgcolor="rgba(0,0,0,0)",
-        font=dict(family="Plus Jakarta Sans, sans-serif", color=INK, size=12),
-        hoverlabel=dict(font_family="Plus Jakarta Sans, sans-serif", bgcolor="white"),
+        font=dict(family="Poppins, sans-serif", color=INK, size=12),
+        hoverlabel=dict(font_family="Poppins, sans-serif", bgcolor="white"),
         legend=dict(orientation="h", yanchor="bottom", y=-0.25, x=0),
     )
-    fig.update_xaxes(gridcolor="#EEF2EF", zeroline=False)
-    fig.update_yaxes(gridcolor="#EEF2EF", zeroline=False)
+    fig.update_xaxes(gridcolor="#F3ECEA", zeroline=False)
+    fig.update_yaxes(gridcolor="#F3ECEA", zeroline=False)
     return fig
 
 
@@ -741,10 +741,10 @@ K-Means Clustering, lalu memakai Association Rules untuk menyarankan produk yang
     html(
         f"""
 <div class="kpi-grid">
-<div class="kpi"><div class="kpi-icon" style="background:#E7F4EE;">👥</div><div><div class="kpi-label">Total Pelanggan</div><div class="kpi-value">{total_customers:,}</div><div class="kpi-sub">pelanggan unik</div></div></div>
-<div class="kpi"><div class="kpi-icon" style="background:#FFF2E6;">🧾</div><div><div class="kpi-label">Akumulasi Transaksi</div><div class="kpi-value">{total_transactions:,}</div><div class="kpi-sub">jumlah Frequency</div></div></div>
-<div class="kpi"><div class="kpi-icon" style="background:#EAF2FE;">💷</div><div><div class="kpi-label">Total Monetary</div><div class="kpi-value">£{total_spending/1e6:,.2f} jt</div><div class="kpi-sub">£{total_spending:,.0f}</div></div></div>
-<div class="kpi"><div class="kpi-icon" style="background:#FDEBF3;">🔗</div><div><div class="kpi-label">Association Rules</div><div class="kpi-value">{total_rules:,}</div><div class="kpi-sub">{len(rules_global)} global · {len(rules_cluster)} per segmen</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#FCEBEA;">👥</div><div><div class="kpi-label">Total Pelanggan</div><div class="kpi-value">{total_customers:,}</div><div class="kpi-sub">pelanggan unik</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#FFF6E0;">🧾</div><div><div class="kpi-label">Akumulasi Transaksi</div><div class="kpi-value">{total_transactions:,}</div><div class="kpi-sub">jumlah Frequency</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#FFF6E0;">💷</div><div><div class="kpi-label">Total Monetary</div><div class="kpi-value">£{total_spending/1e6:,.2f} jt</div><div class="kpi-sub">£{total_spending:,.0f}</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#F8E4E5;">🔗</div><div><div class="kpi-label">Association Rules</div><div class="kpi-value">{total_rules:,}</div><div class="kpi-sub">{len(rules_global)} global · {len(rules_cluster)} per segmen</div></div></div>
 </div>
 """
     )
@@ -806,11 +806,11 @@ K-Means Clustering, lalu memakai Association Rules untuk menyarankan produk yang
     html(
         f"""
 <div class="photo-grid">
-<div class="photo" style="background-image: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(10,40,30,.85) 100%), url('{IMG_AISLE}'), linear-gradient(135deg,#12855F,#0A4A37);">
+<div class="photo" style="background-image: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(70,10,15,.85) 100%), url('{IMG_AISLE}'), linear-gradient(135deg,#D2353D,#6E1419);">
 <div><b>🎯 Promosi tepat sasaran</b><span>Strategi berbeda untuk tiap segmen pelanggan.</span></div></div>
-<div class="photo" style="background-image: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(80,40,10,.85) 100%), url('{IMG_PRODUCE}'), linear-gradient(135deg,#F7B267,#E57F2A);">
+<div class="photo" style="background-image: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(110,60,0,.85) 100%), url('{IMG_PRODUCE}'), linear-gradient(135deg,#F7CF6B,#E09A1F);">
 <div><b>🧺 Bundling produk</b><span>Paket dari produk yang sering dibeli bersama.</span></div></div>
-<div class="photo" style="background-image: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(15,30,70,.85) 100%), url('{IMG_BASKET}'), linear-gradient(135deg,#5B9BF0,#2F5BB7);">
+<div class="photo" style="background-image: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(60,10,15,.85) 100%), url('{IMG_BASKET}'), linear-gradient(135deg,#8E1B22,#5A0F14);">
 <div><b>📈 Naikkan nilai keranjang</b><span>Cross-selling lewat rekomendasi personal.</span></div></div>
 </div>
 """
@@ -868,7 +868,7 @@ elif page == PAGES[1]:
                 plot_df.sort_values("Kelompok", key=lambda c: c == selected_segment),
                 x="Frequency", y="Monetary", color="Kelompok", log_x=True, log_y=True, opacity=0.7,
                 hover_data=["CustomerID", "Recency"],
-                color_discrete_map={selected_segment: s["color"], "Segmen lain": "#D5DBD8"},
+                color_discrete_map={selected_segment: s["color"], "Segmen lain": "#E3D9D7"},
             )
             fig.update_traces(marker=dict(size=7, line=dict(width=0)))
             style_fig(fig, 380)
@@ -923,7 +923,7 @@ elif page == PAGES[2]:
         "Personalized Product Suggestion", "Rekomendasi Produk",
         "Masukkan CustomerID pelanggan terdaftar atau nilai RFM pelanggan baru, pilih satu atau dua produk, "
         "lalu dapatkan saran produk lain yang paling sering dibeli bersama oleh segmen pelanggan tersebut.",
-        "✨", IMG_PRODUCE, tint="rgba(150,70,10,.90)",
+        "✨", IMG_PRODUCE, tint="rgba(150,25,30,.92)",
     )
 
     products = available_products()
@@ -1035,7 +1035,7 @@ elif page == PAGES[2]:
 """
         )
         chips = "".join(f'<span class="chip">{get_item_emoji(p)} {escape(p.title())}</span>' for p in res["products"])
-        pill_bg, pill_fg = ("#FFF2E6", "#C46A1C") if res["is_global"] else ("#E7F4EE", "#0E6B4F")
+        pill_bg, pill_fg = ("#FFF6E0", "#A86F00") if res["is_global"] else ("#FCEBEA", "#B3202A")
         html(
             f'<div class="basket"><span style="font-weight:800;color:#1B2430;">🛒 Keranjang:</span>{chips}'
             f'<span class="arrow">→</span><span style="color:#6B7380;font-size:.88rem;">rekomendasi produk</span>'
@@ -1080,7 +1080,7 @@ elif page == PAGES[3]:
     page_hero(
         "Product Purchase Patterns", "Association Rules",
         "Jelajahi pola pembelian tiga produk — dari seluruh transaksi (global) maupun per segmen pelanggan.",
-        "🔗", IMG_BASKET, tint="rgba(20,45,100,.90)",
+        "🔗", IMG_BASKET, tint="rgba(80,12,18,.93)",
     )
 
     with st.container(border=True):
@@ -1113,10 +1113,10 @@ elif page == PAGES[3]:
     html(
         f"""
 <div class="kpi-grid" style="margin-top:14px;">
-<div class="kpi"><div class="kpi-icon" style="background:#E7F4EE;">📜</div><div><div class="kpi-label">Aturan ditampilkan</div><div class="kpi-value">{n:,}</div></div></div>
-<div class="kpi"><div class="kpi-icon" style="background:#FFF2E6;">🎯</div><div><div class="kpi-label">Rata-rata Confidence</div><div class="kpi-value">{avg_conf}</div></div></div>
-<div class="kpi"><div class="kpi-icon" style="background:#EAF2FE;">🚀</div><div><div class="kpi-label">Rata-rata Lift</div><div class="kpi-value">{avg_lift}</div></div></div>
-<div class="kpi"><div class="kpi-icon" style="background:#FDEBF3;">🏆</div><div><div class="kpi-label">Lift tertinggi</div><div class="kpi-value">{max_lift}</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#FCEBEA;">📜</div><div><div class="kpi-label">Aturan ditampilkan</div><div class="kpi-value">{n:,}</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#FFF6E0;">🎯</div><div><div class="kpi-label">Rata-rata Confidence</div><div class="kpi-value">{avg_conf}</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#FFF6E0;">🚀</div><div><div class="kpi-label">Rata-rata Lift</div><div class="kpi-value">{avg_lift}</div></div></div>
+<div class="kpi"><div class="kpi-icon" style="background:#F8E4E5;">🏆</div><div><div class="kpi-label">Lift tertinggi</div><div class="kpi-value">{max_lift}</div></div></div>
 </div>
 """
     )
@@ -1134,7 +1134,7 @@ elif page == PAGES[3]:
                 st.markdown("**Peta aturan: Support vs Confidence** (ukuran = Lift)")
                 fig = px.scatter(
                     view_rules, x="support", y="confidence", size="lift", color="lift",
-                    color_continuous_scale=["#BFE3D3", "#12855F", "#0A4A37"], size_max=26,
+                    color_continuous_scale=["#F6C6C8", "#D2353D", "#6E1419"], size_max=26,
                     hover_name="Aturan", hover_data={"support": ":.2%", "confidence": ":.1%", "lift": ":.2f"},
                 )
                 fig.update_traces(marker=dict(line=dict(width=1, color="white"), opacity=0.85))
