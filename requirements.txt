@@ -1,7 +1,6 @@
-streamlit
+streamlit>=1.50
 pandas
 numpy
-scikit-learn
-joblib
 plotly
-mlxtend
+scikit-learn==1.6.1
+joblib
